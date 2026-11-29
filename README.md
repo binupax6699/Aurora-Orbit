@@ -72,12 +72,12 @@ Lot of JS code was make using cloud Ai and sum of css when I started and HTML   
 this is my fest project so I don't know how to use git so i just think thats a option because i come from devlogs
 so i got to know git need to use after sum time i work on the project.
 
-<img src="images/005.png">
-
 ### My personal comments in this project 
 my fest big web app project and i lanrn lot os cool stuff to use in my next web app projects.
 actually i have lot of fun and so relaxing and to put a thing together that i hade in my mine fo a lont time a cool erth exploring thing that is not much clattered.
 and looks cool and work good. in thr future i will add more cool stuff and improve it even better for aote better experience.
-acutely learning with ai the hard stuff like js code and basics of sum stuff and im happy what I make.
+acutely learning with ai the hard stuff like js code and basics of sum stuff and im happy what I make
+
+<img src="images/005.png">
 
 **Made with love and care ❤️**
