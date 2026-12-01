@@ -18,16 +18,17 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    
+
 
     <title>Aurora Orbit</title>
 
     <!-- Browser Tab Icon -->
     <link rel="icon" type="image/png" sizes="512x512" href="icons/aurora-orbit.png">
-    <link rel="apple-touch-icone"  sizes="180x180" href="icons/aurora-orbit.png">
+    <link rel="apple-touch-icone" sizes="180x180" href="icons/aurora-orbit.png">
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
@@ -36,10 +37,11 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
     <!-- Saved theme -->
-    <script>try{if(JSON.parse(localStorage.getItem("aurora-orbit-settings")||"{}").theme==="light")document.documentElement.classList.add("light");}catch(e){}</script>
+    <script>try { if (JSON.parse(localStorage.getItem("aurora-orbit-settings") || "{}").theme === "light") document.documentElement.classList.add("light"); } catch (e) { }</script>
 
 </head>
-<body> 
+
+<body>
 
     <!-- LOADING SCREEN -->
     <div id="loading-screen">
@@ -69,11 +71,15 @@
             <button class="search-btn" id="search-btn" aria-label="Search" type="button">
                 <img src="icons/buttons/search.svg" class="menu-icon search-icon" alt="Search">
             </button>
-            
-            <input type="text" id="country-search-input" class="search-input" placeholder="Search a country..." autocomplete="off" spellcheck="false" aria-label="Search for a country">
+
+            <input type="text" id="country-search-input" class="search-input" placeholder="Search a country..."
+                autocomplete="off" spellcheck="false" aria-label="Search for a country">
 
             <button class="search-clear" id="search-clear-btn" type="button" aria-label="Clear search" tabindex="-1">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    aria-hidden="true">
+                    <path d="M5 5l14 14M19 5L5 19" />
+                </svg>
             </button>
 
             <!-- Search results -->
@@ -91,31 +97,35 @@
     <!-- MENU -->
     <div class="top-nav-container" id="top-nav">
 
-       <!-- MENU ACTIONS -->
+        <!-- MENU ACTIONS -->
         <div class="menu-actions" id="menu-actions" aria-hidden="true">
 
             <!-- ================= TOGGLE BORDERS ================= -->
-            <button class="menu-action" id="toggle-borders-btn" type="button" aria-label="Toggle all country borders" title="Toggle All Country Borders">
+            <button class="menu-action" id="toggle-borders-btn" type="button" aria-label="Toggle all country borders"
+                title="Toggle All Country Borders">
                 <img src="icons/buttons/globe.svg" class="menu-icon default-icon" alt="Toggle Borders">
                 <img src="icons/buttons/globe-filled.svg" class="menu-icon pressed-icon" alt="Toggle Borders Active">
             </button>
 
             <!-- ================= FULLSCREEN ================= -->
-            <button class="menu-action" id="fullscreen-btn" type="button" aria-label="Toggle Fullscreen" title="Toggle Fullscreen">
+            <button class="menu-action" id="fullscreen-btn" type="button" aria-label="Toggle Fullscreen"
+                title="Toggle Fullscreen">
                 <img src="icons/buttons/fullscreen.svg" class="menu-icon default-icon" alt="Fullscreen">
                 <img src="icons/buttons/fullscreen-filled.svg" class="menu-icon pressed-icon" alt="Fullscreen Active">
             </button>
 
             <!-- ================= SOCIAL ================= -->
             <div class="social-btn-wrapper">
-                <button class="menu-action" id="social-btn" type="button" aria-label="Social Accounts" title="My Social">
+                <button class="menu-action" id="social-btn" type="button" aria-label="Social Accounts"
+                    title="My Social">
                     <img src="icons/buttons/social.svg" class="menu-icon default-icon" alt="Social">
                     <img src="icons/buttons/social-filled.svg" class="menu-icon pressed-icon" alt="Close Social">
                 </button>
             </div>
 
             <!-- ================= GITHUB ================= -->
-            <a class="menu-action" id="github-link" href="https://github.com/binupax6699/Aurora-Orbit" target="_blank" rel="noopener noreferrer" aria-label="Open Aurora Orbit GitHub" title="GitHub">
+            <a class="menu-action" id="github-link" href="https://github.com/binupax6699/Aurora-Orbit" target="_blank"
+                rel="noopener noreferrer" aria-label="Open Aurora Orbit GitHub" title="GitHub">
                 <img src="icons/buttons/github.svg" class="menu-icon default-icon" alt="GitHub">
                 <img src="icons/buttons/github-filled.svg" class="menu-icon pressed-icon" alt="GitHub Active">
             </a>
@@ -143,30 +153,36 @@
                 <div class="popup-title">My socials</div>
                 <div class="social-list">
                     <!-- YouTube -->
-                    <a href="https://www.youtube.com/@Binupax6699" target="_blank" rel="noopener noreferrer" class="social-item">
+                    <a href="https://www.youtube.com/@Binupax6699" target="_blank" rel="noopener noreferrer"
+                        class="social-item">
                         <div class="social-badge youtube-badge">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                <path
+                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                             </svg>
                         </div>
                         <span class="social-label">YouTube</span>
                     </a>
 
                     <!-- Instagram -->
-                    <a href="https://www.instagram.com/binupax6699" target="_blank" rel="noopener noreferrer" class="social-item">
+                    <a href="https://www.instagram.com/binupax6699" target="_blank" rel="noopener noreferrer"
+                        class="social-item">
                         <div class="social-badge instagram-badge">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                             </svg>
                         </div>
                         <span class="social-label">Instagram</span>
                     </a>
 
                     <!-- TikTok -->
-                    <a href="https://www.tiktok.com/@binupax6699" target="_blank" rel="noopener noreferrer" class="social-item">
+                    <a href="https://www.tiktok.com/@binupax6699" target="_blank" rel="noopener noreferrer"
+                        class="social-item">
                         <div class="social-badge tiktok-badge">
                             <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.67 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.56-1.23 1.59-1.11 2.57.08.77.53 1.48 1.18 1.9.89.58 2.08.57 2.94-.03.71-.5 1.12-1.33 1.13-2.2.02-4.38.01-8.75.01-13.12z"/>
+                                <path
+                                    d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.67 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.56-1.23 1.59-1.11 2.57.08.77.53 1.48 1.18 1.9.89.58 2.08.57 2.94-.03.71-.5 1.12-1.33 1.13-2.2.02-4.38.01-8.75.01-13.12z" />
                             </svg>
                         </div>
                         <span class="social-label">TikTok</span>
@@ -186,12 +202,22 @@
                     <section class="settings-section">
                         <div class="settings-heading">Appearance</div>
                         <div class="theme-options" role="radiogroup" aria-label="Appearance">
-                            <button class="theme-option" id="theme-dark" data-theme="dark" role="radio" aria-checked="true" type="button">
-                                <span class="theme-dot theme-dot-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                            <button class="theme-option" id="theme-dark" data-theme="dark" role="radio"
+                                aria-checked="true" type="button">
+                                <span class="theme-dot theme-dot-dark"><svg viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M5 12.5l4.5 4.5L19 7.5" />
+                                    </svg></span>
                                 <span class="theme-name">Dark</span>
                             </button>
-                            <button class="theme-option" id="theme-light" data-theme="light" role="radio" aria-checked="false" type="button">
-                                <span class="theme-dot theme-dot-light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+                            <button class="theme-option" id="theme-light" data-theme="light" role="radio"
+                                aria-checked="false" type="button">
+                                <span class="theme-dot theme-dot-light"><svg viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                        stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M5 12.5l4.5 4.5L19 7.5" />
+                                    </svg></span>
                                 <span class="theme-name">Light</span>
                             </button>
                         </div>
@@ -202,11 +228,13 @@
                         <div class="settings-heading">Details</div>
                         <div class="settings-row">
                             <span class="settings-label">Stars</span>
-                            <button class="toggle" id="toggle-stars" role="switch" aria-checked="true" aria-label="Stars" type="button"><span class="toggle-knob"></span></button>
+                            <button class="toggle" id="toggle-stars" role="switch" aria-checked="true"
+                                aria-label="Stars" type="button"><span class="toggle-knob"></span></button>
                         </div>
                         <div class="settings-row">
                             <span class="settings-label">Clouds</span>
-                            <button class="toggle" id="toggle-clouds" role="switch" aria-checked="true" aria-label="Clouds" type="button"><span class="toggle-knob"></span></button>
+                            <button class="toggle" id="toggle-clouds" role="switch" aria-checked="true"
+                                aria-label="Clouds" type="button"><span class="toggle-knob"></span></button>
                         </div>
                     </section>
 
@@ -215,12 +243,14 @@
                         <div class="settings-heading">Sound</div>
                         <div class="settings-row settings-row-slider">
                             <span class="settings-label">Ambient</span>
-                            <input class="ambient-slider" id="ambient-volume" type="range" min="0" max="100" step="1" value="0" aria-label="Ambient sound volume">
+                            <input class="ambient-slider" id="ambient-volume" type="range" min="0" max="100" step="1"
+                                value="0" aria-label="Ambient sound volume">
                             <output class="settings-value" id="ambient-value" for="ambient-volume">Off</output>
                         </div>
                         <div class="settings-row settings-row-slider">
                             <span class="settings-label">Buttons</span>
-                            <input class="ambient-slider" id="buttons-volume" type="range" min="0" max="100" step="1" value="50" aria-label="Button sounds volume">
+                            <input class="ambient-slider" id="buttons-volume" type="range" min="0" max="100" step="1"
+                                value="50" aria-label="Button sounds volume">
                             <output class="settings-value" id="buttons-value" for="buttons-volume">50%</output>
                         </div>
                     </section>
@@ -228,16 +258,17 @@
             </div>
         </div>
 
-                  <!-- credits -->
+        <!-- credits -->
         <div class="wl-credits-overlay" id="wl-credits-overlay" aria-hidden="true">
             <div class="wl-credits-card" role="dialog" aria-label="Credits">
                 <div class="wl-credits-head">
-                  <span class="wl-credits-title">Credits</span>
-                  <button class="wl-credits-close" id="wl-credits-close" type="button" aria-label="Close credits">&times;</button>
+                    <span class="wl-credits-title">Credits</span>
+                    <button class="wl-credits-close" id="wl-credits-close" type="button"
+                        aria-label="Close credits">&times;</button>
                 </div>
                 <ul class="wl-credits-list" id="wl-credits-list"></ul>
             </div>
-         </div>
+        </div>
 
         <!-- MENU SLIDER TRIGGER BUTTON -->
         <div class="menu-wrapper">
@@ -273,13 +304,14 @@
     </div>
 
     <!-- COUNTRY PANEL -->
-    <aside id="country-panel" class="country-panel" data-state="hidden" aria-label="Country information" aria-hidden="true">
+    <aside id="country-panel" class="country-panel" data-state="hidden" aria-label="Country information"
+        aria-hidden="true">
 
         <!-- SMALL BAR -->
         <div class="cp-mini" id="cp-mini">
             <div class="cp-mini-bg"></div>
             <svg class="cp-mini-outline" viewBox="0 0 72 420" aria-hidden="true">
-                <path d="M0 0 C0 50 72 34 72 84 L72 336 C72 386 0 370 0 420"/>
+                <path d="M0 0 C0 50 72 34 72 84 L72 336 C72 386 0 370 0 420" />
             </svg>
 
             <div class="cp-mini-content">
@@ -287,8 +319,13 @@
                 <span id="cp-mini-code" class="cp-mini-code"></span>
                 <span id="cp-mini-time" class="cp-mini-time">--:--</span>
 
-                <button class="cp-arrow-btn" id="cp-expand-btn" type="button" aria-label="Open country details" title="Open details" tabindex="-1">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M12 6l6 6-6 6"/></svg>
+                <button class="cp-arrow-btn" id="cp-expand-btn" type="button" aria-label="Open country details"
+                    title="Open details" tabindex="-1">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 6l6 6-6 6" />
+                        <path d="M12 6l6 6-6 6" />
+                    </svg>
                 </button>
 
                 <div class="cp-mini-weather">
@@ -304,7 +341,8 @@
             <!-- DATE & TIME -->
             <div class="cp-card cp-pill cp-clock">
                 <span class="cp-date" id="cp-date">--/--/----</span>
-                <span class="cp-time-wrap"><span class="cp-time" id="cp-time">--:--</span><span class="cp-ampm" id="cp-ampm"></span></span>
+                <span class="cp-time-wrap"><span class="cp-time" id="cp-time">--:--</span><span class="cp-ampm"
+                        id="cp-ampm"></span></span>
             </div>
 
             <!-- MAIN CARD -->
@@ -316,8 +354,13 @@
                         <span class="cp-name" id="cp-name"></span>
                         <span class="cp-region" id="cp-region"></span>
                     </div>
-                    <button class="cp-arrow-btn cp-collapse-btn" id="cp-collapse-btn" type="button" aria-label="Close details" title="Back to small bar" tabindex="-1">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M12 6l6 6-6 6"/></svg>
+                    <button class="cp-arrow-btn cp-collapse-btn" id="cp-collapse-btn" type="button"
+                        aria-label="Close details" title="Back to small bar" tabindex="-1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 6l6 6-6 6" />
+                            <path d="M12 6l6 6-6 6" />
+                        </svg>
                     </button>
                 </div>
 
@@ -372,18 +415,24 @@
         <div class="wp-bar" id="wp-bar">
             <div class="wp-bg"></div>
             <svg class="wp-outline" viewBox="0 0 72 420" aria-hidden="true">
-                <path d="M72 0 C72 50 0 34 0 84 L0 336 C0 386 72 370 72 420"/>
+                <path d="M72 0 C72 50 0 34 0 84 L0 336 C0 386 72 370 72 420" />
             </svg>
 
             <div class="wp-content">
-                <button class="wp-toggle" id="wp-toggle" type="button" aria-label="Show weather layers" aria-expanded="false" title="Hide">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M12 6l6 6-6 6"/></svg>
+                <button class="wp-toggle" id="wp-toggle" type="button" aria-label="Show weather layers"
+                    aria-expanded="false" title="Hide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 6l6 6-6 6" />
+                        <path d="M12 6l6 6-6 6" />
+                    </svg>
                 </button>
 
                 <div class="wp-layers">
                     <span class="wp-divider"></span>
 
-                    <button class="wp-layer" data-layer="precipitation" type="button" aria-label="Precipitation" title="Precipitation">
+                    <button class="wp-layer" data-layer="precipitation" type="button" aria-label="Precipitation"
+                        title="Precipitation">
                         <img src="icons/weather_map/umbrella.svg" class="wp-icon" alt="" draggable="false">
                     </button>
 
@@ -391,7 +440,8 @@
                         <img src="icons/weather_map/wind.svg" class="wp-icon" alt="" draggable="false">
                     </button>
 
-                    <button class="wp-layer" data-layer="temperature" type="button" aria-label="Temperature" title="Temperature">
+                    <button class="wp-layer" data-layer="temperature" type="button" aria-label="Temperature"
+                        title="Temperature">
                         <img src="icons/weather_map/temperature.svg" class="wp-icon" alt="" draggable="false">
                     </button>
                 </div>
@@ -400,7 +450,11 @@
 
         <!-- small tab  -->
         <button class="wp-tab" id="wp-tab" type="button" aria-label="Show weather layers" title="Show" tabindex="-1">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M12 6l6 6-6 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 6l6 6-6 6" />
+                <path d="M12 6l6 6-6 6" />
+            </svg>
         </button>
     </aside>
 
@@ -417,13 +471,14 @@
 
     <!-- JS  -->
     <script src="js/orbit-controls.js"></script> <!-- orbit controls to move -->
-    <script src="js/globe.js"></script>          <!-- globe -->
-    <script src="js/countries.js"></script>      <!-- country data -->
-    <script src="js/interaction.js"></script>    <!-- selection -->
-    <script src="js/country-panel.js"></script>  <!-- country panel -->
-    <script src="js/landmarks.js"></script>      <!-- land marks -->
-    <script src="js/menu.js"></script>           <!-- menu -->
-    <script src="js/weather.js"></script>        <!-- weather -->
+    <script src="js/globe.js"></script> <!-- globe -->
+    <script src="js/countries.js"></script> <!-- country data -->
+    <script src="js/interaction.js"></script> <!-- selection -->
+    <script src="js/country-panel.js"></script> <!-- country panel -->
+    <script src="js/landmarks.js"></script> <!-- land marks -->
+    <script src="js/menu.js"></script> <!-- menu -->
+    <script src="js/weather.js"></script> <!-- weather -->
 
 </body>
+
 </html>
