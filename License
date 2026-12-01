@@ -1,0 +1,34 @@
+AURORA ORBIT NON-COMMERCIAL ATTRIBUTION LICENSE
+Copyright (c) 2026 Binupa
+
+1. Permitted Uses
+You are permitted to use, copy, modify, and distribute this software
+("Aurora Orbit") and modified versions of it, free of charge, solely for
+personal, educational, or non-commercial purposes, provided that:
+  (a) You give clear and visible credit to Binupa as the
+      original creator of Aurora Orbit (including a link to the original
+      repository/project where practical); and
+  (b) You include this copyright notice and license text with any copy or
+      distribution of the software.
+
+2. Restrictions (No Selling or Commercial Publishing)
+Without prior written permission from Binupa, you may NOT:
+  (a) Sell, rent, lease, sublicense, or monetize this software or any
+      modified version of it (including through paid apps, subscriptions,
+      or ad-supported commercial sites); or
+  (b) Use or publish this software or any modified version of it for
+      commercial or business purposes.
+
+3. Third-Party Services & APIs
+This project relies on third-party APIs (such as weather and country data
+services). Anyone using, modifying, or distributing this software is
+responsible for complying with those third-party providers' terms of service
+and API rules.
+
+4. No Warranty & Limitation of Liability
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT
+OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
