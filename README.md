@@ -73,9 +73,9 @@ If you run into any of these issues, try ** > waiting a few seconds, trying agai
 
 ## AI
 
-* Scaffolding the base structure of the app.
+* Making the base structure of the app.
 * Finding compatible APIs, Three.js, and fixing animations.
-* Improving performance and filling in repetitive data (such as countries and their locations).
+* Improving performance and making repetitive data (like countries and their locations).
 
 <img src="images/005.png">
 
