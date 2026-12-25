@@ -48,7 +48,7 @@ this is real time so I use API for the Wind and Precipitation and also if its of
 * **Photos:** by Wikimedia Commons [commons.wikimedia.org](https://commons.wikimedia.org)
 
 ## License
-fully open source do anything with this 
+the code fully open source do anything with this, sadly you can not use the athere stuff because there under different license :(
 
 * **Free to use, copy, modify, and share:** for personal/non-commercial projects.
 * **Credit required:** Please credit [**Binupa**](https://github.com/binupax6699) as the original creator.
