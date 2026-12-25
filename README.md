@@ -48,7 +48,7 @@ this is real time so I use API for the Wind and Precipitation and also if its of
 * **Photos:** by Wikimedia Commons [commons.wikimedia.org](https://commons.wikimedia.org)
 
 ## License
-This project is licensed under the **Aurora Orbit Non-Commercial Attribution License** — see the [LICENSE](./LICENSE) file for details.
+fully open source do anything with this 
 
 * **Free to use, copy, modify, and share:** for personal/non-commercial projects.
 * **Credit required:** Please credit [**Binupa**](https://github.com/binupax6699) as the original creator.
