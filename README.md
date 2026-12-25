@@ -58,10 +58,10 @@ This project is licensed under the **Aurora Orbit Non-Commercial Attribution Lic
 
 There are a few external issues outside of my control that may occasionally affect the app.
 
-* **Slow loading:** Assets and images may sometimes take longer to load.
-* **API delays or downtime:** External APIs can occasionally be slow or temporarily unavailable.
-* **Blocked requests:** Some APIs may be blocked depending on your network or browser settings.
-* **Missing data:** Certain data points may not always be available from the source.
+* **Slow loading:** Assets and images will sometimes take longer to load.
+* **API delays or downtime:** External APIs can occasionally be slow or temporarily/not unavailable.
+* **Blocked requests:** Some APIs will be blocked on your network or browser settings.
+* **Missing data:** Certain data points will not always be available from the sources.
 * **Rate limits:** Some APIs have usage limits (e.g., World Bank, Open-Meteo).
 
 ### Quick Fixes
@@ -69,13 +69,12 @@ There are a few external issues outside of my control that may occasionally affe
 If you run into any of these issues, try ** > waiting a few seconds, trying again, or reloading the page**.
 
 > [!CAUTION]
-> I cannot fix these issues directly because they depend on external servers and services outside of my control.
+> I cannot fix these issues directly because they depend on external servers and services outside of my control in this web app.
 
-## AI
+## AI Used in 
 
-* Making the base structure of the app.
-* Finding compatible APIs, Three.js, and fixing animations.
-* Improving performance and making repetitive data (like countries and their locations).
+I Making the base structure of the app.
+Finding good APIs, Three.js, and fixing animations and Improving performance and making repetitive and big amounts of data (like countries and their locations).
 
 <img src="images/005.png">
 
